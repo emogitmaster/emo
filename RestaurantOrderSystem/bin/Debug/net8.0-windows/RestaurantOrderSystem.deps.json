@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "RestaurantOrderSystem/1.0.0": {
+        "runtime": {
+          "RestaurantOrderSystem.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RestaurantOrderSystem/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
